@@ -1,0 +1,1 @@
+Many features built for this fork are also applicable to the official upstream repo, such changes are based on the fork's `upstream/dev` branch and applied via a PR to upstreams `dev` branch and the fork's `community` branch. 
