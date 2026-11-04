@@ -4,6 +4,7 @@ The workflow for these features are as follows:
 1. Checkout the [dev](https://github.com/session-foundation/websites/tree/dev) branch from [session-foundation/websites](https://github.com/session-foundation/websites/tree/dev)
 2. Create a new feature branch using the naming convention `feature/*`
 3. Create a PR on the community repo against the [community](https://github.com/Aerilym/session-community-staking-portal/tree/community) branch
+4. Create a [new feature issue](https://github.com/Aerilym/session-community-staking-portal/issues/new/choose) if one does not exist, which will be used to track the PRs in both repos
 
 Once the PR is approved and merged into the [community](https://github.com/Aerilym/session-community-staking-portal/tree/community) branch, a maintainer will make a PR to the [session-foundation/websites](https://github.com/session-foundation/websites/tree/dev) repo from that feature branch (never from the [community](https://github.com/Aerilym/session-community-staking-portal/tree/community) branch).
 
