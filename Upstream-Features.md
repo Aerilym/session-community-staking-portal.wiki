@@ -1,5 +1,7 @@
 Many features built for this fork are also applicable to the official upstream repo, such changes are based on the [upstream/dev](https://github.com/session-foundation/websites/tree/dev) branch and applied via a PR to [upstream/dev](https://github.com/session-foundation/websites/tree/dev) and the fork's [community](https://github.com/Aerilym/session-community-staking-portal/tree/community) branch.
 
+**NOTE: Never merge the fork's `community` branch into the feature branch, the feature branch must remain based on upstream's `dev` branch to ensure cross-repo consistency**
+
 The workflow for these features are as follows:
 1. Checkout the [dev](https://github.com/session-foundation/websites/tree/dev) branch from [session-foundation/websites](https://github.com/session-foundation/websites/tree/dev)
 2. Create a new feature branch using the naming convention `feature/*`
