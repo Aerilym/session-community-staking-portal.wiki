@@ -12,6 +12,6 @@ Once the PR is approved and merged into the [community](https://github.com/Aeril
 
 ## Features
 
-Node Notifications - [feat/notifications](https://github.com/Aerilym/session-community-staking-portal/tree/feat/notifications)
+[Node Notifications](https://github.com/Aerilym/session-community-staking-portal/issues/1) - [feat/notifications](https://github.com/Aerilym/session-community-staking-portal/tree/feat/notifications)
 
-Hide Staked Nodes - [feat/hide-stakes](https://github.com/Aerilym/session-community-staking-portal/tree/feat/hide-stakes)
+[Hide Staked Nodes](https://github.com/Aerilym/session-community-staking-portal/issues/3) - [feat/hide-stakes](https://github.com/Aerilym/session-community-staking-portal/tree/feat/hide-stakes)
