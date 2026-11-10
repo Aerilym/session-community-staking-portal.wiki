@@ -20,3 +20,8 @@ Once the PR is approved and merged into the [community](https://github.com/Aeril
 ## Minor Features
 
 [Custom Scrollbars](https://github.com/Aerilym/session-community-staking-portal/issues/7) - [feat/custom-scrollbar](https://github.com/Aerilym/session-community-staking-portal/tree/feat/custom-scrollbar)
+
+
+## Minor Fixes
+
+[Registration Stake Amount Validation](https://github.com/Aerilym/session-community-staking-portal/issues/10) - [fix/registration-min-stake](https://github.com/Aerilym/session-community-staking-portal/tree/fix/registration-min-stake)
