@@ -10,8 +10,13 @@ The workflow for these features are as follows:
 
 Once the PR is approved and merged into the [community](https://github.com/Aerilym/session-community-staking-portal/tree/community) branch, a maintainer will make a PR to the [session-foundation/websites](https://github.com/session-foundation/websites/tree/dev) repo from that feature branch (never from the [community](https://github.com/Aerilym/session-community-staking-portal/tree/community) branch).
 
-## Features
+## Major Features
 
 [Node Notifications](https://github.com/Aerilym/session-community-staking-portal/issues/1) - [feat/notifications](https://github.com/Aerilym/session-community-staking-portal/tree/feat/notifications)
 
 [Hide Staked Nodes](https://github.com/Aerilym/session-community-staking-portal/issues/3) - [feat/hide-stakes](https://github.com/Aerilym/session-community-staking-portal/tree/feat/hide-stakes)
+
+
+## Minor Features
+
+[Custom Scrollbars](https://github.com/Aerilym/session-community-staking-portal/issues/7) - [feat/custom-scrollbar](https://github.com/Aerilym/session-community-staking-portal/tree/feat/custom-scrollbar)
